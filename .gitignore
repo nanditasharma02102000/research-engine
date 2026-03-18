@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+venv/
+venv2/
+.venv/
+
+# Environment files
+.env
+
+# Frontend
+node_modules/
+dist/
+
+# Generated reports and runtime outputs
+reports/
+bachend/reports/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
